@@ -74,7 +74,7 @@ karan@github:~$ ls ./work
 <pre>
 karan@github:~$ git activity
 ----------------------------
-  127 contributions in the last year
+  128 contributions in the last year
   6 public repos  |  4 followers
 
          Jul     Aug       Sep     Oct     Nov       Dec
@@ -83,7 +83,7 @@ karan@github:~$ git activity
   Tue  . . . . . . . . . . . . - . . . . . . . . . . . . +
   Wed  . . . . # . . . . . . . . . . - - . . . . . . + . .
   Thu  . . . . + . . . . . . . . . . # . . . . . . . - . .
-  Fri  . . . . . . . . . . . . . . . @ . . . . . . . + . .
+  Fri  . . . . . . . . . . . . . . . @ . . . . . . . + . -
   Sat  + . . . + . . . . . . . . . . . . . # . + . . . .
 
        less  . - + # @  more
